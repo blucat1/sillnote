@@ -4,6 +4,8 @@ A free rental walkthrough for renters. Record what you see when you get the keys
 
 **[Open Sillnote](https://blucat1.github.io/sillnote/)** · [See an example report](https://blucat1.github.io/sillnote/#example) · [Read the field guide](https://blucat1.github.io/sillnote/#guide)
 
+[![Sillnote workspace with an example living room and a new walkthrough button](docs/workspace.jpg)](https://blucat1.github.io/sillnote/)
+
 ## Take it through a move
 
 1. Choose **New walkthrough**. Name the place, select its rooms, and optionally enter the address or move-in date.

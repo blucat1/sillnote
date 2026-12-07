@@ -26,3 +26,13 @@ The app was built in a new repository on macOS with Node 24.22.0, npm, and synth
 ## Verification scope
 
 Browser sessions used fictional names and synthetic images. Automated accessibility rules complement keyboard and visual checks. Physical-device coverage, renter peer feedback, buyer commitments and revenue have not been measured. The [research plan](RESEARCH.md) describes how to collect that evidence separately.
+
+## December 6, 2026 · public GitHub Pages launch
+
+GitHub Actions built and deployed commit `25a64d8f4e71faffde572c63a4c5916dfb800ab1`. The public home returned HTTP 200. Both the automated public check and an independent request verified the SHA-256 digest of the home and all 19 entries in the release manifest. [Launch workflow](https://github.com/blucat1/sillnote/actions/runs/47743335698) · [Live site](https://blucat1.github.io/sillnote/)
+
+- All **16 browser cases passed against the public URL**, including accessibility scans on both viewport profiles, cross-profile backup transfer, offline reopening, and reusable blank checklists.
+- An independent iPhone 13-emulated WebKit session used the public origin to create a walkthrough, attach a generated PNG, record both phases, save, reload and open the report. Both notes and the 70 × 45 photo persisted. No external requests, HTTP writes, failed responses or browser errors were observed in that session.
+- Chromium printed the public example’s changed condition and both labeled drawings into a 150,068-byte PDF. PDFKit confirmed one populated page with the light-switch observation and no workspace navigation.
+- The screenshot in the README was captured from the public site in a new browser profile. It contains the built-in illustrative example and an empty workspace.
+- A separate 390 px Chrome session on the public site created a record online, disabled the network, then changed a condition, entered a note, attached a PNG, and saved. A fresh offline tab reopened all three and decoded the photo in the report. The report also survived reconnection. The worker stayed scoped to `/sillnote/`. All 51 HTTP requests observed during this test were same-origin reads, with zero synthetic private markers in URLs, WebSocket connections, or runtime errors.
